@@ -1,9 +1,9 @@
 {
-	"version": "3.48.0.443",
+	"version": "3.50.0.441",
 	"description": "",
 	"homepage": "https://meeting.tencent.com/",
-	"url": "https://updatecdn.meeting.qq.com/cos/6ea283807b18703cbe387f63fc7d463f/TencentMeeting_0300000000_3.48.0.443.publish.officialwebsite.exe#/dl.7z",
-	"hash": "md5:6ea283807b18703cbe387f63fc7d463f",
+	"url": "https://updatecdn.meeting.qq.com/cos/bd0346e14e8affa2d5d99b00e622ee1b/TencentMeeting_0300000000_3.50.0.441.publish.officialwebsite.exe#/dl.7z",
+	"hash": "md5:bd0346e14e8affa2d5d99b00e622ee1b",
 	"persist": [
 		"WeMeet"
 	],
