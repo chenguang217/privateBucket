@@ -1,5 +1,5 @@
 {
-	"version": "1.104.7",
+	"version": "1.106.6",
 	"description": "a vpn software",
 	"homepage": "https://tailscale.com/",
 	"architecture": {
@@ -37,8 +37,8 @@
 					"Start-Process cmd -Args '/c', \"sc create Tailscale binpath=$dir\\tailscaled.exe DisplayName=Tailscale start=auto & sc start Tailscale\" -Verb RunAs -WindowStyle hidden"
 				]
 			},
-			"url": "https://pkgs.tailscale.com/stable/tailscale-setup-1.104.7-amd64.msi#/dl.exe",
-			"hash": "676b5b32fdd1aeaee90d8e8f38e222635b216fbdfbf877bf01cb1d7cda330ec5"
+			"url": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6-amd64.msi#/dl.exe",
+			"hash": "9b7bef47bc3b6eb717118fc591413321eb0737c59b801c5347ec71dd25cab38b"
 		},
 		"32bit": {
 			"installer": {
@@ -74,8 +74,8 @@
 					"Start-Process cmd -Args '/c', \"sc create Tailscale binpath=$dir\\tailscaled.exe DisplayName=Tailscale start=auto & sc start Tailscale\" -Verb RunAs -WindowStyle hidden"
 				]
 			},
-			"url": "https://pkgs.tailscale.com/stable/tailscale-setup-1.104.7-x86.msi#/dl.exe",
-			"hash": "54e063e08eb8d618c57be7fd3b82cf4e2d3ab3a95a0b366e113ab01f353d99e5"
+			"url": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6-x86.msi#/dl.exe",
+			"hash": "3a0e9ac581a2e2e98b7ce4347beb3f6d81d1e73fab65c170c0e93fe8cce0ce71"
 		}
 	},
 	"uninstaller": {
