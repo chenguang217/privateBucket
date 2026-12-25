@@ -1,9 +1,9 @@
 {
-	"version": "7.7.0.839",
+	"version": "7.7.5.841",
 	"description": "client for Quark Netdisk",
 	"homepage": "https://pan.quark.cn/",
-	"url": "https://puds-down.uc.cn/down/u4/ssxyvtwsswzstssyw99w89stsuss9svywssv9yyyxz8uxv9ssssstsstssssvtuzf/935f644c695e39162b6ca2e7c5f4cb5e?_trigger_key=2361b319a42d337#/dl.exe",
-	"hash": "md5:e379ce18a79b3771dc354457ab90c227",
+	"url": "https://puds-down.uc.cn/down/u4/zz563362z47z1zz64995z5z1z2zz2145138694zz6464395zzzzz1zz1zzzz3127p/a05a7cb7a6dcbf0a97db76f530511e8c?_trigger_key=2361b319a42d337#/dl.exe",
+	"hash": "md5:fca3c11fb9910f6def5a4f554085cc34",
 	"installer": {
 		"script": [
 			"innounp -x $dir\\dl.exe -d\"$dir\"",
