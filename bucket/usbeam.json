@@ -1,13 +1,13 @@
 {
-	"version": "3.63",
+	"version": "5.0.1",
 	"description": "By means of modifing hosts file,it can provide best CDN IP address to enhance your online function experience.",
 	"homepage": "https://www.dogfight360.com/blog/475/",
 	"url": "https://github.com/chenguang217/bucketFiles/releases/download/1.0/usbeam.zip",
-	"hash": "md5:49d77665a7530090c66c2f232c788790",
+	"hash": "md5:9bd5ab690c72e1fb3f7d2b4eb3063aef",
 	"extract_dir": "UsbEAm Hosts Editor",
 	"shortcuts": [
 		[
-			"UsbEAm Hosts Editor v3.63.exe",
+			"UsbEAm Hosts Editor v5.0.1.exe",
 			"UsbEAm Hosts Editor"
 		]
 	]
