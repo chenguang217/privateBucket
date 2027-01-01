@@ -1,10 +1,10 @@
 {
-	"version": "2.33.2",
+	"version": "2.34.0",
 	"description": "",
 	"homepage": "http://www.verysync.com",
-	"url": "https://dl-cn.verysync.com/releases/v2.33.2/verysync-windows-amd64-v2.33.2.zip",
-	"hash": "md5:b6f1ef3dc8eb8efd06aa5f08b3096ab4",
-	"extract_dir": "verysync-windows-amd64-v2.33.2",
+	"url": "https://dl-cn.verysync.com/releases/v2.34.0/verysync-windows-amd64-v2.34.0.zip",
+	"hash": "md5:008132e9910a54df925fef5384e76eeb",
+	"extract_dir": "verysync-windows-amd64-v2.34.0",
 	"installer": {
 		"script": [
 			"$WshShell = New-Object -comObject WScript.Shell",
